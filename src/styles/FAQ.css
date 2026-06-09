@@ -1,0 +1,112 @@
+/* ── FAQ Section ── */
+.faq-section {
+  background: var(--cream);
+}
+
+.faq-grid {
+  display: grid;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+/* ── Wrapper div (NOT a button) — always visible ── */
+.faq-item {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--white);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: border-color 220ms ease, box-shadow 220ms ease;
+
+  /* Always visible — no opacity tricks */
+  opacity: 1;
+  transform: none;
+}
+
+.faq-item:hover {
+  box-shadow: var(--shadow);
+}
+
+.faq-item.open {
+  border-left: 4px solid var(--accent);
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+}
+
+/* ── Question button inside the wrapper ── */
+.faq-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 20px 20px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text-dark);
+  line-height: 1.5;
+  transition: color 220ms ease;
+}
+
+.faq-head:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.faq-item.open .faq-head {
+  color: var(--accent);
+}
+
+.faq-question {
+  flex: 1;
+}
+
+.faq-icon {
+  color: var(--accent);
+  font-weight: 900;
+  font-size: 22px;
+  line-height: 1;
+  flex-shrink: 0;
+  display: inline-block;
+  transition: transform 220ms ease;
+  user-select: none;
+}
+
+/* ── Answer panel — height driven by inline style from JSX ── */
+.faq-body {
+  overflow: hidden;
+  transition: max-height 300ms ease;
+}
+
+.faq-body p {
+  margin: 0;
+  padding: 0 20px 20px 20px;
+  color: var(--text-mid);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .faq-grid {
+    margin-top: 28px;
+    gap: 10px;
+  }
+
+  .faq-head {
+    padding: 16px;
+    font-size: 14px;
+  }
+
+  .faq-body p {
+    padding: 0 16px 16px 16px;
+    font-size: 13px;
+  }
+}

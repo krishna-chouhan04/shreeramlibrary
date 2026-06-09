@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <!-- Guidance Counselor Bubble -->
+  <path d="M12 17C15.866 17 19 14.3137 19 11C19 7.68629 15.866 5 12 5C8.13401 5 5 7.68629 5 11C5 12.3862 5.54942 13.6593 6.47192 14.6547C6.1666 15.5707 5.56844 16.5768 5.1147 17.0734C5.00699 17.1913 5.09355 17.375 5.2539 17.3602C6.77259 17.2197 8.01633 16.5591 8.75133 16.0359C9.76166 16.6625 10.849 17 12 17Z" stroke="#8B1A1A" stroke-width="1.8" stroke-linejoin="round" fill="#8B1A1A" fill-opacity="0.05" />
+  
+  <!-- Inner Golden Sparkle/Star representing Guidance/Counselling -->
+  <path d="M12 8L12.8 9.8L14.6 10.6L12.8 11.4L12 13.2L11.2 11.4L9.4 10.6L11.2 9.8L12 8Z" fill="#F5A623" stroke="#F5A623" stroke-width="0.5" stroke-linejoin="round" />
+  
+  <!-- Second bubble backdrop -->
+  <path d="M16.5 12.5C17.8807 12.5 19 11.6046 19 10.5" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round" />
+</svg>

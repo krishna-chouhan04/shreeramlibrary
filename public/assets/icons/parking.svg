@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <!-- Security circle shield -->
+  <circle cx="12" cy="12" r="9" stroke="#8B1A1A" stroke-width="1.8" fill="#8B1A1A" fill-opacity="0.05" />
+  
+  <!-- Parking Letter P -->
+  <path d="M9 16V8H12.5C13.8807 8 15 9.11929 15 10.5C15 11.8807 13.8807 13 12.5 13H9" stroke="#F5A623" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- CCTV Camera overlay in the top-right -->
+  <path d="M16 6L18 8" stroke="#8B1A1A" stroke-width="1.2" stroke-linecap="round" />
+  <path d="M15 5H18V7" stroke="#8B1A1A" stroke-width="1.2" stroke-linecap="round" />
+</svg>

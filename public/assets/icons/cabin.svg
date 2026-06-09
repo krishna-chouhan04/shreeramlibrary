@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <!-- Desk/Cabin structure -->
+  <path d="M3 14H21V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V14Z" stroke="#8B1A1A" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M3 14V4C3 3.44772 3.44772 3 4 3H20C20.5523 3 21 3.44772 21 4V14" stroke="#8B1A1A" stroke-width="1.8" stroke-linejoin="round" />
+  
+  <!-- Desk divider line -->
+  <path d="M12 3V14" stroke="#8B1A1A" stroke-width="1.5" stroke-dasharray="2 2" />
+  
+  <!-- Laptop/Book on desk -->
+  <path d="M5 11.5L8 10L11 11.5" stroke="#F5A623" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Premium Chair -->
+  <rect x="14" y="8" width="5" height="4" rx="1" fill="#F5A623" stroke="#F5A623" stroke-width="1" />
+  <path d="M16.5 12V14" stroke="#F5A623" stroke-width="1.5" />
+</svg>

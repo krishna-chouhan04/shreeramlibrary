@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <!-- Roof/Pediment -->
+  <path d="M12 3L2 9H22L12 3Z" fill="#8B1A1A" stroke="#8B1A1A" stroke-width="1.5" stroke-linejoin="round" />
+  <!-- Pillars -->
+  <rect x="5" y="11" width="2" height="8" rx="0.5" fill="#F5A623" stroke="#F5A623" stroke-width="0.5" />
+  <rect x="11" y="11" width="2" height="8" rx="0.5" fill="#F5A623" stroke="#F5A623" stroke-width="0.5" />
+  <rect x="17" y="11" width="2" height="8" rx="0.5" fill="#F5A623" stroke="#F5A623" stroke-width="0.5" />
+  <!-- Foundation/Base -->
+  <path d="M3 20H21" stroke="#8B1A1A" stroke-width="2" stroke-linecap="round" />
+  <!-- Top beam -->
+  <path d="M4 9H20V11H4V9Z" fill="#8B1A1A" />
+</svg>
